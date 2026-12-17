@@ -66,7 +66,7 @@ idioma, una marca `%…%` sin sustituir o unos datos estructurados que no sean
 JSON válido.
 
 **Las cartas de muestra son copia** de `src/data/cards/decks/` del juego: cuatro
-de las 40 gratis, una por forma de responder, y las mismas que ya salen en las
+de las 45 gratis en local, una por forma de responder. No todas salen en las
 capturas de las tiendas. Van sin respuestas, como se ven antes de destapar. Si
 una cambia en el juego, se cambia aquí.
 
